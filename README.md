@@ -1,3 +1,4 @@
+HEAD
 SyncDoc – Collaborative Document Engine with AST Conflict Resolution
 
 SyncDoc is a real-time collaborative document editing platform that allows multiple users to create, edit, and manage documents simultaneously.
@@ -5,4 +6,7 @@ SyncDoc is a real-time collaborative document editing platform that allows multi
 The system uses an Abstract Syntax Tree (AST)-based document structure to detect and resolve editing conflicts when multiple users modify the same document at the same time.
 
 The main goal of SyncDoc is to provide a reliable collaborative editing experience with real-time synchronization, structured document management, and intelligent conflict resolution.
+
+
+
 
