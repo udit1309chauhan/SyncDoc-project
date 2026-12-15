@@ -7,6 +7,17 @@ The system uses an Abstract Syntax Tree (AST)-based document structure to detect
 
 The main goal of SyncDoc is to provide a reliable collaborative editing experience with real-time synchronization, structured document management, and intelligent conflict resolution.
 
+🚀 Project Overview
+
+In traditional document editing systems, multiple users editing the same content simultaneously can create synchronization problems and conflicting changes.
+
+SyncDoc addresses this challenge by introducing an AST-based conflict resolution engine.
+
+It represents document content as a structured tree and compares concurrent modifications to identify conflicting changes and merge compatible updates.
+
+Project Type: Individual Full-Stack Development Project
+Development Duration: 1 Month
+Architecture: MERN Stack
 
 
 
