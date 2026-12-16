@@ -19,5 +19,14 @@ Project Type: Individual Full-Stack Development Project
 Development Duration: 1 Month
 Architecture: MERN Stack
 
+🎯 Main Objectives
+
+Build a real-time collaborative document editor.
+Allow multiple users to edit the same document simultaneously.
+Implement AST-based document representation.
+Detect concurrent editing conflicts.
+Resolve compatible changes automatically.
+Maintain document version history.
+Provide secure user authentication and document access control.
 
 
