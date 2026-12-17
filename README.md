@@ -29,4 +29,66 @@ Resolve compatible changes automatically.
 Maintain document version history.
 Provide secure user authentication and document access control.
 
+✨ Key Features
+1. User Authentication
+User registration and login.
+Secure password hashing.
+JWT-based authentication.
+Protected routes.
+
+2. Document Management
+Create new documents.
+Edit and delete documents.
+View saved documents.
+Share documents with other users.
+
+3. Real-Time Collaboration
+Multiple users can edit the same document.
+Real-time content synchronization using Socket.IO.
+Display active collaborators.
+Track document editing activity.
+
+4. AST-Based Conflict Resolution
+Represent document content using an Abstract Syntax Tree.
+Detect concurrent document modifications.
+Compare document versions.
+Identify conflicting changes.
+Merge non-conflicting changes automatically.
+Handle overlapping edits using a deterministic conflict policy.
+
+5. Document Version History
+Save document versions.
+Track document updates.
+View previous versions.
+Restore an earlier version.
+
+6. Access Management
+Document owner permissions.
+Editor and viewer roles.
+Secure document access.
+
+🛠️ Technology Stack
+Technology
+Purpose
+React.js
+Frontend development
+Tailwind CSS
+UI styling
+Node.js
+Backend runtime
+Express.js
+REST API development
+MongoDB
+Database
+Mongoose
+Database modeling
+Socket.IO
+Real-time communication
+JWT
+Authentication
+bcrypt
+Password security
+TipTap / ProseMirror
+Rich-text editor and document structure
+
 
