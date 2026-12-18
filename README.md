@@ -91,4 +91,29 @@ Password security
 TipTap / ProseMirror
 Rich-text editor and document structure
 
+🧠 AST Conflict Resolution Workflow
+SyncDoc uses a structured document representation to manage concurrent editing.
+Workflow:
+Convert document content into an AST structure.
+Maintain a base document version.
+Receive editing operations from different users.
+Compare changes against the base version.
+Detect overlapping and non-overlapping modifications.
+Automatically merge compatible changes.
+Apply a deterministic policy to unresolved conflicts.
+Synchronize the updated document with connected users.
+
+Example:
+
+Original Document:
+Hello World
+
+User A changes it to:
+Hello Students
+
+User B changes another paragraph to:
+Welcome to SyncDoc
+
+SyncDoc compares both changes and merges them when they do not conflict.
+If both users modify the same content differently, the conflict resolution engine identifies the conflict and applies its defined resolution policy.
 
