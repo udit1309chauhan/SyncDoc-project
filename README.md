@@ -117,3 +117,12 @@ Welcome to SyncDoc
 SyncDoc compares both changes and merges them when they do not conflict.
 If both users modify the same content differently, the conflict resolution engine identifies the conflict and applies its defined resolution policy.
 
+🔮 Future Enhancements
+
+Advanced operational transformation.
+Improved conflict resolution algorithms.
+Real-time cursor tracking.
+Comments and suggestions.
+Offline editing support.
+Export documents as PDF.
+AI-powered document assistance
