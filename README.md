@@ -126,3 +126,18 @@ Comments and suggestions.
 Offline editing support.
 Export documents as PDF.
 AI-powered document assistance
+
+👨‍💻 Developer
+
+Project Name: SyncDoc
+Project Type: Individual Project
+Domain: Full-Stack Web Development
+Developer: Chauhan Udit
+
+📌 Project Status
+
+Currently under development.
+
+The primary focus is building a reliable collaborative document editing engine with AST-based conflict detection and resolution.
+
+SyncDoc – Making Collaborative Editing Smarter, Faster, and More Reliable.
